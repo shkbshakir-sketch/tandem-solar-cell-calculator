@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://shkbshakir-sketch.github.io/tandem-iv-combiner/sitemap.xml
+Sitemap: https://shkbshakir-sketch.github.io/tandem-solar-cell-calculator/sitemap.xml
