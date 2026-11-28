@@ -5,23 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="data:," />
-    <title>Tandem IV Combiner | Free Solar Cell Tandem Calculator</title>
-    <meta name="description" content="Free online Tandem IV Combiner tool. Combine two solar cell I-V curves, calculate tandem performance, compare 2-terminal and 4-terminal configurations, and export results." />
+    <title>Tandem Solar Cell Calculator | Free Tandem I-V Curve Combiner</title>
+    <meta name="description" content="Free online Tandem Solar Cell Calculator tool. Combine two solar cell I-V curves, calculate tandem performance, compare 2-terminal and 4-terminal configurations, and export results." />
     <meta name="author" content="Shakib Shakir Rick, Department of EEE, Uttara University" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://shkbshakir-sketch.github.io/tandem-iv-combiner/" />
+    <link rel="canonical" href="https://shkbshakir-sketch.github.io/tandem-solar-cell-calculator/" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://shkbshakir-sketch.github.io/tandem-iv-combiner/" />
-    <meta property="og:title" content="Tandem I-V Combiner — Tandem Solar Cell I–V Curve Calculator" />
+    <meta property="og:url" content="https://shkbshakir-sketch.github.io/tandem-solar-cell-calculator/" />
+    <meta property="og:title" content="Tandem Solar Cell Calculator — Tandem Solar Cell I–V Curve Calculator" />
     <meta property="og:description" content="Give the two subcell I–V curves, get the full tandem result: Voc, Jsc, FF, efficiency, combined curve, CSV download and a 3D result view. Free online tool." />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Tandem IV Combiner | Free Solar Cell Tandem Calculator" />
+    <meta name="twitter:title" content="Tandem Solar Cell Calculator | Free Solar Cell Tandem Calculator" />
     <meta name="twitter:description" content="Free tandem solar cell calculator and IV curve combiner. Combine top and bottom subcell I-V curves to get Voc, Jsc, fill factor and efficiency." />
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      "name": "Tandem I-V Combiner",
+      "name": "Tandem Solar Cell Calculator",
       "applicationCategory": "ScientificApplication",
       "operatingSystem": "Web browser",
       "description": "Free online calculator that combines the I-V curves of a top and a bottom subcell into the full two-terminal tandem solar cell result: open-circuit voltage, short-circuit current density, fill factor, efficiency and the combined I-V curve, with a 3D result view.",
@@ -41,7 +41,7 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What input files does the Tandem I-V Combiner accept?",
+          "name": "What input files does the Tandem Solar Cell Calculator accept?",
           "acceptedAnswer": { "@type": "Answer", "text": "It accepts plain text, CSV, DAT and SCAPS-1D .iv files with two columns: voltage in volts and current density in mA/cm². You can also paste the numbers directly or use the sample files on the page. Header lines are skipped automatically." }
         },
         {
@@ -66,7 +66,7 @@
         },
         {
           "@type": "Question",
-          "name": "Is the Tandem I-V Combiner free?",
+          "name": "Is the Tandem Solar Cell Calculator free?",
           "acceptedAnswer": { "@type": "Answer", "text": "Yes. It is free to use online with no sign-up. The calculation runs in your browser, and you can download the combined curve, tables and graphs for your work." }
         }
       ]
@@ -495,7 +495,7 @@
     <header class="site">
       <div class="site-inner">
         <div class="brand">
-          <h1>Free Tandem Solar Cell I-V Curve Combiner</h1>
+          <h1>Tandem Solar Cell Calculator</h1>
           <p data-i18n="brand_tag">Give the I–V curves of the two subcells — top and bottom — and get the full two-terminal tandem result in seconds. Built for perovskite/silicon and other tandem solar cell work, including SCAPS-1D output.</p>
           <span class="free-tag" data-i18n="free_tag">Free · Public access · No sign-up</span>
         </div>
@@ -1038,7 +1038,7 @@
         </div>
         <div class="help-grid">
           <div class="card">
-            <h3>What is a Tandem IV Combiner?</h3>
+            <h3>What is a Tandem Solar Cell Calculator?</h3>
             <p>A tandem solar cell stacks two subcells — a wide-bandgap top cell and a low-bandgap bottom cell — so each absorbs a different part of the sunlight. This tool takes the measured or simulated I-V curve of each subcell and builds the curve of the full device from them, without running a new simulation.</p>
             <p>It is handy when the two subcells were simulated or measured separately, for example a perovskite top cell on a silicon bottom cell, and you want the combined performance before fabricating the stack.</p>
           </div>
@@ -1117,7 +1117,7 @@
       <!-- what is a tandem combiner -->
       <section class="block" aria-labelledby="about-head">
         <div class="block-head">
-          <h2 id="about-head">What Is a Tandem I-V Combiner?</h2>
+          <h2 id="about-head">What Is a Tandem Solar Cell Calculator?</h2>
         </div>
         <div class="help-grid">
           <div class="card guide-card">
@@ -1189,7 +1189,7 @@
       </section>
 
       <footer class="site">
-        <span><strong>Tandem I-V Combiner</strong> — <span data-i18n="footer_l">free online tandem solar cell I–V curve calculator.</span></span>
+        <span><strong>Tandem Solar Cell Calculator</strong> — <span data-i18n="footer_l">free online tandem solar cell I–V curve calculator.</span></span>
         <span data-i18n="offline_note">Mostly offline: once loaded, the calculator and the 3D view (Three.js is included with the page) keep working without internet. Only the Google Fonts typeface needs internet — offline, a built-in fallback font is used instead, so the layout may look slightly different.</span>
         <span class="dev-bottom">
           <span data-i18n="dev_by">Developed by</span><br />
@@ -3733,7 +3733,7 @@
 
       function summaryText(){
         var t = state.tandem; if (!t) return "";
-        var s = "Tandem I-V Combiner result\n" +
+        var s = "Tandem Solar Cell Calculator result\n" +
           "Top subcell:    Voc " + fmt(state.top.voc, 3) + " V, Jsc " + fmt(state.top.jsc, 2) + " mA/cm2, FF " + fmt(state.top.ff, 2) + " %, eta " + fmt(state.top.eff, 2) + " %\n" +
           "Bottom subcell: Voc " + fmt(state.bottom.voc, 3) + " V, Jsc " + fmt(state.bottom.jsc, 2) + " mA/cm2, FF " + fmt(state.bottom.ff, 2) + " %, eta " + fmt(state.bottom.eff, 2) + " %\n";
         state.extras.forEach(function(x, i){
@@ -3752,7 +3752,7 @@
       }
       var notifyBody = "";
       function updateNotifyLink(){
-        notifyBody = "Hello Shakib,\n\nI used the Tandem I-V Combiner. Here is the result I got:\n\n" + summaryText() + "\n";
+        notifyBody = "Hello Shakib,\n\nI used the Tandem Solar Cell Calculator. Here is the result I got:\n\n" + summaryText() + "\n";
       }
 
       /* mail panel - direct mailto was opening a blank page in some browsers,
@@ -3770,10 +3770,10 @@
         else fallback();
       }
       var MAIL_TEMPLATES = {
-        help: { subject: "Tandem I-V Combiner — Help / Problem report",
-                body: "Hello Shakib,\n\nI used the Tandem I-V Combiner and I need help / found a problem:\n\n(Please describe it here)\n" },
-        use: { subject: "Tandem I-V Combiner — I used your tool",
-               body: "Hello Shakib,\n\nI used the Tandem I-V Combiner. Thank you for making it public.\n" }
+        help: { subject: "Tandem Solar Cell Calculator — Help / Problem report",
+                body: "Hello Shakib,\n\nI used the Tandem Solar Cell Calculator and I need help / found a problem:\n\n(Please describe it here)\n" },
+        use: { subject: "Tandem Solar Cell Calculator — I used your tool",
+               body: "Hello Shakib,\n\nI used the Tandem Solar Cell Calculator. Thank you for making it public.\n" }
       };
       var lastFocus = null;
       function openMail(kind){
@@ -3846,7 +3846,7 @@
       }
       function methodsText(){
         var t = state.tandem; if (!t) return "";
-        var s = "Tandem result computed with Tandem I-V Combiner v" + TOOL_VERSION + " (" + todayText() + "), Pin = " +
+        var s = "Tandem result computed with Tandem Solar Cell Calculator v" + TOOL_VERSION + " (" + todayText() + "), Pin = " +
           fmt(state.pin, 0) + " mW/cm², " + spectrumTopExport() + " and " + spectrumBottomExport() + " (spectrum as stated by the user)";
         if (state.specFactor !== 1) s += ", with a spectral correction factor of " + state.specFactor.toFixed(2) + " applied to the bottom-cell current";
         if (state.vLossMv > 0 || state.rLossPct > 0) s += ", with user-entered loss estimates applied (interfacial voltage loss " + fmt(state.vLossMv, 0) + " mV subtracted from the combined Voc, optical reflection loss " + fmt(state.rLossPct, 1) + " % subtracted from the Jsc)";
@@ -3859,7 +3859,7 @@
       $("dl-csv").addEventListener("click", function(){
         var t = state.tandem; if (!t) return;
         var rows = [
-          "# Tandem I-V Combiner v" + TOOL_VERSION,
+          "# Tandem Solar Cell Calculator v" + TOOL_VERSION,
           "# Date: " + todayText(),
           "# Pin: " + fmt(state.pin, 0) + " mW/cm2",
           "# Spectrum (as stated by the user): " + spectrumTopExport() + "; " + spectrumBottomExport(),
@@ -3911,7 +3911,7 @@
           g.drawImage(img, pad, pad + 108, chartW, chartH);
           g.fillStyle = dark ? "#8ba298" : "#68796f";
           g.font = "22px 'IBM Plex Sans', sans-serif";
-          g.fillText("Tandem I-V Combiner v" + TOOL_VERSION + " · " + todayText() + " · Pin = " + fmt(state.pin, 0) + " mW/cm² · Pmax " + fmt(t.pmax, 2) + " mW/cm² at Vmpp " + fmt(t.vmpp, 3) + " V", pad, cv.height - 34);
+          g.fillText("Tandem Solar Cell Calculator v" + TOOL_VERSION + " · " + todayText() + " · Pin = " + fmt(state.pin, 0) + " mW/cm² · Pmax " + fmt(t.pmax, 2) + " mW/cm² at Vmpp " + fmt(t.vmpp, 3) + " V", pad, cv.height - 34);
           URL.revokeObjectURL(url);
           if (cv.toBlob) cv.toBlob(function(b){ if (b){ downloadBlob("tandem-result.png", b); toast(T("toast_png")); } }, "image/png");
           else toast(T("toast_copyfail"));
@@ -3931,7 +3931,7 @@
         return "Voltage (V),Current density (mA/cm2)\n" + txt.replace(/\t/g, ",") + "\n";
       }
       function sampleIvText(){
-        return "SCAPS-1D I-V curve — sample file (Tandem I-V Combiner)\n" +
+        return "SCAPS-1D I-V curve — sample file (Tandem Solar Cell Calculator)\n" +
           "Two numeric columns: voltage (V), current density (mA/cm2).\n" +
           "Header lines like these are skipped automatically.\n\n" +
           "V (V)\tJ (mA/cm2)\n" + exampleCurve(1.26, 21.0, 0.055) + "\n";
@@ -4201,7 +4201,7 @@
       var PUB_HEAD_PLAIN = ["Device", "Voc (V)", "Jsc (mA/cm²)", "FF (%)", "η (%)", "V at tandem MPP (V)"];
       function latexTable(){
         var rows = pubRows(); if (!rows) return "";
-        var s = "% Tandem I-V Combiner v" + TOOL_VERSION + " — " + todayText() + ", Pin = " + fmt(state.pin, 0) + " mW/cm2\n" +
+        var s = "% Tandem Solar Cell Calculator v" + TOOL_VERSION + " — " + todayText() + ", Pin = " + fmt(state.pin, 0) + " mW/cm2\n" +
           "\\begin{table}[htbp]\n\\centering\n" +
           "\\caption{Tandem solar cell performance (two-terminal series combination).}\n" +
           "\\label{tab:tandem-iv}\n\\begin{tabular}{lccccc}\n\\toprule\n" +
@@ -4273,7 +4273,7 @@
       }
       function buildDocx(){
         var rows = pubRows(); if (!rows) return null;
-        var title = "Tandem solar cell performance — Tandem I-V Combiner v" + TOOL_VERSION + ", " + todayText() +
+        var title = "Tandem solar cell performance — Tandem Solar Cell Calculator v" + TOOL_VERSION + ", " + todayText() +
           ", Pin = " + fmt(state.pin, 0) + " mW/cm², two-terminal series combination.";
         if (state.vLossMv > 0 || state.rLossPct > 0)
           title += " Loss estimates applied (user-entered): interfacial voltage loss " + fmt(state.vLossMv, 0) +
